@@ -31,7 +31,7 @@ make check
 
 * Edit configure.ac, change version number
 
-* Create new commit "Bumping version xxx" (see git log)
+* Create new commit "Bump version to 0.x.x" (see git log)
 
 * Push to GitHub
 
