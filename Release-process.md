@@ -61,7 +61,7 @@ A repository owner or collaborator can then merge the pull request into the mast
 
 * Go to openstreetmap-cgimap directory
 
-* Sign
+* Sign the new version with your pgp key (has to match the one on launchpad)
 
 `debuild -kPGP_KEY -S -sa`
 
