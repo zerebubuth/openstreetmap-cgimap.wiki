@@ -1,5 +1,7 @@
 # :bug: Fix a bug or create a new feature
 
+(it is assumed that you've already cloned the cgimap repo)
+
 * Create a new branch
 
 `git checkout -b patch/issue_1234`
@@ -21,9 +23,11 @@ make check
 
 * Create a Pull request on GitHub, discuss changes
 
-* Merge Pull Request into master
+A repository owner or collaborator can then merge the pull request into the master branch, assuming unit tests pass.
 
 # :rocket: Preparing a new release
+
+(Steps for repo owners or collaborators)
 
 * Check out master branch
 
