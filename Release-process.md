@@ -49,6 +49,8 @@ make check
 
 ## Publishing on Ubuntu Launchpad
 
+(An Ubuntu Launchpad user is required at this point, sign up involves signing some Code of Conduct document, uploading pgp public keys, etc. Refer to the Ubuntu Launchpad website for details: https://launchpad.net)
+
 * Create tar ball
 
 `tar cvfj openstreetmap-cgimap_0.7.4.orig.tar.bz2 --exclude .git openstreetmap-cgimap`
@@ -63,6 +65,9 @@ make check
 
 `dput ppa:mmd-osm/cgimap openstreetmap-cgimap_0.7.4-1~bionic1_source.changes `
 
+Once the build process has finished, the new PPA version can be copied over to https://launchpad.net/~osmadmins/+archive/ubuntu/ppa (needs to be triggered by osmadmins)
+
+See https://launchpad.net/~mmd-osm/+archive/ubuntu/cgimap/+packages
 
 ## Publishing on GitHub
 
