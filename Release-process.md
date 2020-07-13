@@ -59,6 +59,8 @@ A repository owner or collaborator can then merge the pull request into the mast
 
 `tar cvfj openstreetmap-cgimap_0.7.4.orig.tar.bz2 --exclude .git openstreetmap-cgimap`
 
+(`--exclude debian`)
+
 * Go to openstreetmap-cgimap directory
 
 * Sign the new version with your pgp key (has to match the one on launchpad)
