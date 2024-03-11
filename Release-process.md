@@ -57,10 +57,6 @@ A repository owner or collaborator can then merge the pull request into the mast
 
 * Create tar ball
 
-`tar cvfj openstreetmap-cgimap_0.7.4.orig.tar.bz2 --exclude .git openstreetmap-cgimap`
-
-(`--exclude debian`)
-
 `tar --exclude='openstreetmap-cgimap/.git' --exclude='openstreetmap-cgimap/debian' -jcvf openstreetmap-cgimap_0.9.0.orig.tar.bz2  openstreetmap-cgimap`
 
 
