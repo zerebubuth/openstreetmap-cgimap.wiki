@@ -27,6 +27,9 @@ A repository owner or collaborator can then merge the pull request into the mast
 
 # :rocket: Preparing a new release
 
+> [!IMPORTANT]
+> Outdated info! The release process has changes since release 2.0.0.
+
 (Steps for repo owners or collaborators)
 
 * Check out master branch
