@@ -52,7 +52,7 @@ project(openstreetmap-cgimap`
 
 * Upload tag to GitHub: `git push origin v2.0.0`
 
-* Wait for package build to finish successfully. This could take around 10 minutes.
+* Wait for package build to complete successfully. This could take around 10 minutes.
 
 * Based on the new tag, update the draft release with up to date release notes.
 
