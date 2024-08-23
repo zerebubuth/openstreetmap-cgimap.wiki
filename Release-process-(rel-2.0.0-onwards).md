@@ -43,22 +43,14 @@ project(openstreetmap-cgimap`
 
 * Update debian/changelog
 
-- Add list of changes in this release
-- Stick to the format used fro the previous release
+   - Add list of changes in this release
+   - Stick to the format used fro the previous release
 
 * Create new commit "Bump version to 0.x.x" (see git log)
 
-* Tag the new version 
+* Tag the new version:  `git tag v2.0.0`
 
-Example:
-
-(checkout master branch first)
-
-`git tag v0.7.4`
-
-* Upload tag to GitHub
-
-`git push origin v0.7.4`
+* Upload tag to GitHub: `git push origin v2.0.0`
 
 * Based on the new tag, update the draft release with up to date release notes.
 
