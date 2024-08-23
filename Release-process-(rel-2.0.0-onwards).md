@@ -1,0 +1,69 @@
+# :bug: Fix a bug or create a new feature
+
+(it is assumed that you've already cloned the cgimap repo)
+
+* Create a new branch
+
+`git checkout -b patch/issue_1234`
+
+* Do the necessary code changes
+
+* Build and run unit tests
+
+```
+make V=0 -j7
+make check
+```
+
+* Commit changes
+
+* Upload branch
+
+`git push origin patch/issue_1234`
+
+* Create a Pull request on GitHub, discuss changes
+
+A repository owner or collaborator can then merge the pull request into the master branch, assuming unit tests pass.
+
+# :rocket: Preparing a new release
+
+(Steps for repo owners or collaborators)
+
+* Check out master branch
+
+* `git pull`
+
+* Edit CMakeLists.txt, change version number in project section.
+
+```
+project(openstreetmap-cgimap`
+        `LANGUAGES CXX`
+        `VERSION "0.10.0.${CURRENT_TIMESTAMP}"
+```
+
+* Update debian/changelog
+
+- Add list of changes in this release
+- Stick to the format used fro the previous release
+
+* Create new commit "Bump version to 0.x.x" (see git log)
+
+* Tag the new version 
+
+Example:
+
+(checkout master branch first)
+
+`git tag v0.7.4`
+
+* Upload tag to GitHub
+
+`git push origin v0.7.4`
+
+* Based on the new tag, update the draft release with up to date release notes.
+
+https://github.com/zerebubuth/openstreetmap-cgimap/releases
+
+* Check Debian package attachments
+
+* Publish draft version as new release
