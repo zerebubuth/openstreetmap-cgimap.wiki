@@ -44,7 +44,7 @@ project(openstreetmap-cgimap`
 * Update debian/changelog
 
    - Add list of changes in this release
-   - Stick to the format used fro the previous release
+   - Stick to the format used by a previous release
 
 * Create new commit "Bump version to 0.x.x" (see git log)
 
