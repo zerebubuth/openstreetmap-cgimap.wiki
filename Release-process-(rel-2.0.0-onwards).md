@@ -6,7 +6,7 @@
 
 `git checkout -b patch/issue_1234`
 
-* Fix the bug, or worm on some new feature
+* Fix the bug, add some new feature, etc.
 
 * Build and run unit tests
 
