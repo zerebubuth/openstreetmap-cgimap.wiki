@@ -6,16 +6,16 @@
 
 `git checkout -b patch/issue_1234`
 
-* Do the necessary code changes
+* Fix the bug, or worm on some new feature
 
 * Build and run unit tests
 
-```
-make V=0 -j7
-make check
-```
+Follow the README file for details on how to compile and run tests: https://github.com/zerebubuth/openstreetmap-cgimap
 
 * Commit changes
+
+   - provide a short summary of the issue in the commit message
+   - if needed, also add a long text
 
 * Upload branch
 
