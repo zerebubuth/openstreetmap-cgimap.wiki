@@ -61,3 +61,5 @@ https://github.com/zerebubuth/openstreetmap-cgimap/releases
 * Check Debian package attachments
 
 * Publish draft version as new release
+
+* Create a new operations ticket on https://github.com/openstreetmap/operations/issues with a link to the most recent release.
