@@ -50,7 +50,7 @@ project(openstreetmap-cgimap`
 
 * Tag the new version:  `git tag v2.0.0`
 
-* Upload tag to GitHub: `git push origin v2.0.0`
+* Upload tag to GitHub: `git push --atomic origin master v2.0.0`
 
 * Wait for package build to complete successfully. This could take around 10 minutes.
 
