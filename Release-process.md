@@ -1,3 +1,5 @@
+<!--
+
 # :bug: Fix a bug or create a new feature
 
 (it is assumed that you've already cloned the cgimap repo)
@@ -94,3 +96,5 @@ Example:
 * Based on the new tag, create a new release on GitHub
 
 https://github.com/zerebubuth/openstreetmap-cgimap/releases
+
+-->
